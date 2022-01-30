@@ -10,3 +10,5 @@ The 4 official dictionaries use by the Scrabble creators:
 - Random-House Webster's College Dictionary, 2000 2nd revised and updated Random House edition
 
 Source: https://scrabbleplayers.org/w/How_lexicons_are_compiled
+
+Words in the app come from the Standard Words List from this page: https://scrabble.merriam.com/word-lists
