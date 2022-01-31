@@ -12,3 +12,5 @@ The 4 official dictionaries use by the Scrabble creators:
 Source: https://scrabbleplayers.org/w/How_lexicons_are_compiled
 
 Words in the app come from the Standard Words List from this page: https://scrabble.merriam.com/word-lists
+
+Color palette https://paletton.com/#uid=60H1g0kiXmR9MMLdYuWntfIsi7J
